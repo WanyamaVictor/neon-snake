@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Neon Snake</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>NEON&nbsp;SNAKE</h1>
+      <div class="scores">
+        <div class="pill">SCORE <span id="score">0</span></div>
+        <div class="pill">BEST <span id="best">0</span></div>
+        <div class="pill">COMBO <span id="combo">x1</span></div>
+      </div>
+    </header>
+
+    <div class="stage">
+      <canvas id="game" width="600" height="600"></canvas>
+      <div id="overlay" class="overlay">
+        <h2 id="overlay-title">NEON SNAKE</h2>
+        <p id="overlay-text">Eat the orbs. Don't bite yourself.<br>Arrow keys / WASD to move.</p>
+        <button id="start-btn">PRESS&nbsp;START</button>
+        <p class="hint">Tip: chain orbs quickly to build a combo multiplier.</p>
+      </div>
+    </div>
+
+    <footer>
+      <span>Arrows / WASD &middot; <b>P</b> pause &middot; <b>Space</b> restart</span>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
