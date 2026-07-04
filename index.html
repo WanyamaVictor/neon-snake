@@ -19,16 +19,22 @@
 
     <div class="stage">
       <canvas id="game" width="600" height="600"></canvas>
+      <button id="mute-btn" class="mute-btn" aria-label="Toggle sound">SOUND ON</button>
       <div id="overlay" class="overlay">
         <h2 id="overlay-title">NEON SNAKE</h2>
         <p id="overlay-text">Eat the orbs. Don't bite yourself.<br>Arrow keys / WASD to move.</p>
+        <div class="difficulty" id="difficulty" role="group" aria-label="Difficulty">
+          <button class="diff-btn" data-diff="chill">CHILL</button>
+          <button class="diff-btn" data-diff="normal">NORMAL</button>
+          <button class="diff-btn" data-diff="insane">INSANE</button>
+        </div>
         <button id="start-btn">PRESS&nbsp;START</button>
-        <p class="hint">Tip: chain orbs quickly to build a combo multiplier.</p>
+        <p class="hint">Tip: chain orbs quickly to build a combo multiplier. Grab the golden orb before it fades.</p>
       </div>
     </div>
 
     <footer>
-      <span>Arrows / WASD &middot; <b>P</b> pause &middot; <b>Space</b> restart</span>
+      <span>Arrows / WASD &middot; <b>P</b> pause &middot; <b>Space</b> restart &middot; <b>M</b> mute</span>
     </footer>
   </div>
   <script src="script.js"></script>
